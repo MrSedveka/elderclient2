@@ -1,0 +1,150 @@
+# ============================================================
+# IDE and editor files
+# ============================================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# NetBeans
+/nbproject/
+nbactions.xml
+nb-configuration.xml
+project.properties
+
+# Eclipse
+.project
+.settings/
+.classpath
+.factorypath
+
+
+# ============================================================
+# Gradle and Kotlin
+# ============================================================
+
+.gradle/
+.kotlin/
+
+# Build output
+**/build/
+**/out/
+**/target/
+*.class
+
+
+# ============================================================
+# Generated client artifacts
+# ============================================================
+
+/classes/artifacts/client_jar/run.bat
+/classes/artifacts/client_jar/client.jar
+
+/runelite-client/dependencies.txt
+/runelite-client/src/main/resources/META-INF/MANIFEST.MF
+/runelite-client/src/main/resources/runelite/
+
+/runelite-client/src/main/resources/net/runelite/client/injected-client.oprs
+
+.live/
+.staging/
+
+
+# ============================================================
+# Binary archives
+# ============================================================
+
+*.jar
+*.zip
+*.tar
+*.gz
+*.7z
+
+# Required Gradle wrapper binary
+!gradle/wrapper/gradle-wrapper.jar
+
+# Required local Maven compatibility dependencies
+!_local-maven/**/*.jar
+
+
+# ============================================================
+# Local project inventories and generated reports
+# ============================================================
+
+/project-full-tree.txt
+/project-roadmap-tree.txt
+/project-git-files.txt
+/project-complete-file-list.txt
+/project-complete-tree.txt
+/project-inventory-summary.json
+/project-roadmap-artifacts-checksums.json
+
+/build/reports/
+
+
+# ============================================================
+# Temporary backups and patch files
+# ============================================================
+
+*.BACKUP
+*.backup
+*.bak
+*.orig
+*.rej
+*.tmp
+*~
+
+
+# ============================================================
+# Logs and JVM crash reports
+# ============================================================
+
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+
+# ============================================================
+# macOS
+# ============================================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon files can contain trailing carriage returns
+Icon?
+
+# Thumbnails
+._*
+
+# Files that may appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories created on remote AFP shares
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+
+# ============================================================
+# Windows
+# ============================================================
+
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.stackdump
